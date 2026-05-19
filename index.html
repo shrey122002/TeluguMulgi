@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Tejasvi</title>
+    <style>
+        /* Reset and Base Styles */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #0f172a; /* Dark sleek base to make animations pop */
+            color: #334155;
+            line-height: 1.8;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* --- Strong Visible Background Animations --- */
+        .animated-bg {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 1;
+            overflow: hidden;
+        }
+
+        .orb {
+            position: absolute;
+            border-radius: 50%;
+            filter: blur(40px);
+            opacity: 0.6;
+            mix-blend-mode: screen;
+            animation: moveAround 20s infinite linear alternate;
+        }
+
+        .orb-1 {
+            width: 350px;
+            height: 350px;
+            background: radial-gradient(circle, #38bdf8 0%, rgba(255,255,255,0) 70%);
+            top: -10%;
+            left: 10%;
+            animation-duration: 15s;
+        }
+
+        .orb-2 {
+            width: 450px;
+            height: 450px;
+            background: radial-gradient(circle, #818cf8 0%, rgba(255,255,255,0) 70%);
+            bottom: -15%;
+            right: 10%;
+            animation-duration: 22s;
+            animation-delay: -2s;
+        }
+
+        .orb-3 {
+            width: 300px;
+            height: 300px;
+            background: radial-gradient(circle, #2dd4bf 0%, rgba(255,255,255,0) 70%);
+            top: 40%;
+            left: 50%;
+            animation-duration: 18s;
+            animation-delay: -5s;
+        }
+
+        @keyframes moveAround {
+            0% { transform: translate(0, 0) scale(1) rotate(0deg); }
+            33% { transform: translate(100px, 80px) scale(1.2) rotate(120deg); }
+            66% { transform: translate(-50px, 150px) scale(0.8) rotate(240deg); }
+            100% { transform: translate(40px, -60px) scale(1.1) rotate(360deg); }
+        }
+
+        /* --- Container Card --- */
+        .card {
+            background: rgba(255, 255, 255, 0.96);
+            max-width: 650px;
+            width: 100%;
+            padding: 40px 50px;
+            border-radius: 24px;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            backdrop-filter: blur(12px);
+            z-index: 10;
+            
+            /* Entrance animation for the letter */
+            animation: scaleInCard 1s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        @keyframes scaleInCard {
+            from { opacity: 0; transform: scale(0.95) translateY(20px); }
+            to { opacity: 1; transform: scale(1) translateY(0); }
+        }
+
+        /* Decorative Header */
+        .header {
+            text-align: center;
+            margin-bottom: 35px;
+        }
+
+        .header h1 {
+            font-size: 24px;
+            color: #1e293b;
+            font-weight: 600;
+            letter-spacing: -0.5px;
+            margin-bottom: 8px;
+        }
+
+        .header .divider {
+            height: 3px;
+            width: 40px;
+            background-color: #64748b;
+            margin: 0 auto;
+            border-radius: 2px;
+        }
+
+        /* Letter Body */
+        .content p {
+            margin-bottom: 20px;
+            font-size: 15.5px;
+            color: #475569;
+            text-align: justify;
+        }
+
+        .content p.highlight {
+            font-weight: 500;
+            color: #1e293b;
+        }
+
+        /* Footer / Sign-off */
+        .footer {
+            margin-top: 35px;
+            padding-top: 25px;
+            border-top: 1px solid #f1f5f9;
+            text-align: left;
+            font-size: 14px;
+            color: #64748b;
+        }
+
+        /* Responsive adjustments for mobile devices */
+        @media (max-width: 480px) {
+            .card {
+                padding: 30px 25px;
+            }
+            .header h1 {
+                font-size: 21px;
+            }
+            .content p {
+                font-size: 14.5px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Strong Visible Background Motion Layer -->
+    <div class="animated-bg">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+    </div>
+
+    <!-- Main Content Container -->
+    <div class="card">
+        <div class="header">
+            <h1>Sorry Tejuuuu😭😭😭😭</h1>
+            <div class="divider"></div>
+        </div>
+
+        <div class="content">
+            <p>Hey Tejasvi,</p>
+
+            <p>I know things are incredibly strained between us right now, and I know you are deeply angry and upset with me. I completely understand why you feel this way, and I am writing this because I genuinely want to take full responsibility and say I am deeply sorry for the mess I caused.</p>
+
+            <p>Everything happened so fast during that situation with our senior, and out of sheer panic and a total lapse in judgment, I made a massive mistake. I blurted out your name when I shouldn't have, which ended up dragging you into a spiral of allegations and confusing phone calls to match everything up. It was a complete mistake and a terrible slip-of-the-tongue on my part, but I know that doesn't change the stress, frustration, and trouble it brought directly to you.</p>
+
+            <p>I value you immensely—both as my senior and as someone who has been incredibly important to me. The very last thing I ever wanted to do was break your trust, make you feel compromised, or cause you this kind of headache. I hate that my actions put you in a position where you feel like you can't trust me or even talk to me right now.</p>
+
+            <p class="highlight">I am not asking you to fix this, and I don't expect you to reply right away. I completely respect your space and the fact that you are angry. I just honestly needed you to know the truth: it was an honest, panicked mistake, and I am truly, deeply sorry for hurting you. I hope that with time, you can find a way to forgive me.</p>
+        </div>
+
+        <div class="footer">
+            <p>With respect,</p>
+            <p style="margin-top: 5px; font-weight: 500; color: #334155;">Shreyan</p>
+        </div>
+    </div>
+
+</body>
+</html>
